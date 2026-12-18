@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at 20% 20%, #25205c, transparent 35%),radial-gradient(circle at 80% 80%, #142b5a, transparent 35%),#090b18;
+    color: white;
+}
+
+.section1 {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(88, 80, 255, 0.15), inset 0 0 30px rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(15px);
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 35px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+    background: linear-gradient(90deg, #00eaff, #a855f7, #ff4ecd);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 12px #7255ff80);
+}
+
+.players-name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 18px 12px;
+}
+
+.players-name span {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#player1-name {
+    color: #00eaff;
+    display: none;
+}
+
+#player2-name {
+    color: #ff4ecd;
+    display: none;
+}
+
+#vs-text {
+    color: #858ba7;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.players-name span:nth-of-type(2) {
+    color: #00eaff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+}
+
+.players-name span:nth-of-type(4) {
+    color: #ff4ecd;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+}
+
+input {
+    width: 125px;
+    padding: 11px 10px;
+    background: #14182b;
+    border: 1px solid #343b60;
+    border-radius: 9px;
+    color: white;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #858ba7;
+}
+
+input:focus {
+    border-color: #00eaff;
+    box-shadow: 0 0 12px #00eaff50;
+}
+
+button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #536dfe, #a855f7);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px #7955ff50;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 22px #7955ff90;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#status-text {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-bottom: 25px;
+    color: #00eaff;
+    font-size: 16px;
+    font-weight: 600;
+    background: rgba(0, 234, 255, 0.08);
+    border: 1px solid rgba(0, 234, 255, 0.2);
+    border-radius: 30px;
+    box-shadow: 0 0 15px #00eaff15;
+}
+
+.game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row img {
+    width: 105px;
+    height: 105px;
+    object-fit: contain;
+    padding: 15px;
+    background: #171c32;
+    border: 2px solid #343b60;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 4px 15px #0005;
+}
+
+.row img:hover {
+    background: #222b4c;
+    border-color: #00eaff;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px #00eaff60, inset 0 0 15px #00eaff15;
+}
+
+.section1 > button {
+    background: linear-gradient(135deg, #ff4ecd, #a855f7);
+    padding: 12px 30px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 500px) {
+
+    .section1 {
+        padding: 30px 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+        letter-spacing: 2px;
+    }
+
+    .row img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .players-name {
+        gap: 8px;
+    }
+
+    input {
+        width: 110px;
+    }
+
+    h2 {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="./static/css/base.css">
+</head>
+
+<body>
+
+    <section class="section1">
+
+        <h1>TIC TAC TOE</h1>
+
+        <div class="players-name">
+
+            <input type="text" id="input1" placeholder="Player 1">
+
+            <span id="player1-name"></span>
+
+            <span>X</span>
+
+            <button type="button" onclick="startGame()">Start</button>
+
+            <span id="vs-text">VS</span>
+
+            <span>O</span>
+
+            <span id="player2-name"></span>
+
+            <input type="text" id="input2" placeholder="Player 2">
+
+        </div>
+
+        <h2 id="status-text">Enter player names to start</h2>
+
+        <div class="game">
+
+            <div class="row">
+                <img src="./static/img/cell-bg.png" id="c1" onclick="clickCell('c1')">
+                <img src="./static/img/cell-bg.png" id="c2" onclick="clickCell('c2')">
+                <img src="./static/img/cell-bg.png" id="c3" onclick="clickCell('c3')">
+            </div>
+
+            <div class="row">
+                <img src="./static/img/cell-bg.png" id="c4" onclick="clickCell('c4')">
+                <img src="./static/img/cell-bg.png" id="c5" onclick="clickCell('c5')">
+                <img src="./static/img/cell-bg.png" id="c6" onclick="clickCell('c6')">
+            </div>
+
+            <div class="row">
+                <img src="./static/img/cell-bg.png" id="c7" onclick="clickCell('c7')">
+                <img src="./static/img/cell-bg.png" id="c8" onclick="clickCell('c8')">
+                <img src="./static/img/cell-bg.png" id="c9" onclick="clickCell('c9')">
+            </div>
+
+        </div>
+
+        <button onclick="restartGame()">Restart</button>
+
+    </section>
+
+    <script src="./static/js/script.js"></script>
+
+</body>
+
+</html>
